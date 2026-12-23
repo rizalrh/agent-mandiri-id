@@ -1,0 +1,12 @@
+# Gate Record — <program>
+- Sumber resmi:
+- Scope:
+- Out of scope:
+- Fee/deposit:
+- KYC tahap:
+- Reputasi/slot/deadline:
+- Aturan AI/scanner:
+- Reward:
+- Novelty dicek tanggal:
+- Rute submit:
+- Keputusan: GAS / TUNDA / LEWATI — alasan:
